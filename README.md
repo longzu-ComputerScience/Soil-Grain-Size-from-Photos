@@ -1,4 +1,4 @@
-# Soil Grain Size from Photos (19th place solution of 1,071)
+# Soil Grain Size from Photos: 19th place solution of 1,071
 
 **Multiscale DINOv2 and attention-based multiple-instance learning for soil particle-size distributions**
 
