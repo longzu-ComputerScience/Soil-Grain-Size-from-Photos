@@ -1,0 +1,40 @@
+# Restricted or large inputs: never commit
+/data/*
+!/data/README.md
+!/data/.gitkeep
+/external_data/
+/runs/
+/artifacts/
+/submissions/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+*.log
+
+# Credentials
+kaggle.json
+.kaggle/
+.env
+.env.*
+.netrc
+*.pem
+*.key
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

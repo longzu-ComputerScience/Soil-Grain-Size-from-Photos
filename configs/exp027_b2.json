@@ -1,0 +1,53 @@
+{
+  "_comment": "Documented recipe of the EXP-027 B2 submission. The executable source of truth is scripts/kaggle_tilemil/extract_v2_kernel_src.py and train3_kernel_src.py; tests/test_recipe_config.py checks that these values match them.",
+  "experiment": "EXP-027 B2 (B2_s10)",
+  "targets_mm": [0.002, 0.0063, 0.02, 0.063, 0.2, 0.63, 2, 6.3, 20, 63, 200],
+  "preprocessing": {
+    "scales_px_per_mm": [2, 4, 10],
+    "target_psf_mm": {"2": 0.70, "4": 0.35, "10": 0.14},
+    "source_psf_mm": {"kaggle_android": 0.22, "iphone": 0.09, "frdr": 0.06, "ucl": 0.09},
+    "native_eligibility": "native_ppm >= 0.95 * scale",
+    "tile_px": 224,
+    "tile_field_of_view_mm": {"2": 112, "4": 56, "10": 22.4},
+    "stride_px": {"2": 112, "4": 112, "10": 224},
+    "max_tiles_per_image": {"2": 64, "4": 96, "10": 96},
+    "max_masked_fraction_per_tile": 0.10,
+    "color": "grayscale; divided by a masked Gaussian local mean (sigma 12.5 mm, computed at 1 px/mm); median/MAD contrast normalization clipped to +-3.2; mapped to uint8 (128 + 40 z) and replicated to 3 channels"
+  },
+  "encoder": {
+    "name": "facebook/dinov2-base",
+    "frozen": true,
+    "precision": "fp16",
+    "tile_feature": "last-layer CLS token concatenated with mean patch token (1536-d) + 3 one-hot scale flags",
+    "revision": "not pinned in the competition run (AutoModel.from_pretrained default revision at run time)"
+  },
+  "head": {
+    "type": "gated-attention multiple-instance learning (one bag per soil, all photos and scales)",
+    "input_norm": "LayerNorm",
+    "hidden": 256,
+    "dropout": 0.25,
+    "attention_hidden": 128,
+    "output": "softmax over 11 mass bins -> cumulative sum",
+    "loss": "smoothed distance outside [lo, hi] label interval (eps 0.005), weighted by log10 diameter spacing",
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "schedule": "OneCycleLR",
+    "epochs": 60,
+    "batch_soils": 16,
+    "train_tiles_per_bag": 48,
+    "eval_tiles_per_bag": 384,
+    "seeds": [0, 1, 2],
+    "seed_aggregation": "mean of predicted CDFs"
+  },
+  "training_data": {
+    "kaggle": "24 labelled soils (exact labels)",
+    "frdr": "294 dry physical soils / 741 dry photos (first image _01 of up to 4 trays per soil); interval labels",
+    "not_used_in_b2": ["FRDR moist photos (ablation B1)", "UCL (evaluation only)", "SandSnap", "BJTU"]
+  },
+  "validation": {
+    "kaggle": "leave-one-soil-out (24 folds)",
+    "frdr": "5 soil folds ordered by sha256('20261110:' + id)",
+    "source_transfer": "FRDR only -> 24 Kaggle soils"
+  }
+}

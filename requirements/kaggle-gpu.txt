@@ -1,0 +1,13 @@
+# The DINOv2 extraction and MIL training ran as private Kaggle GPU kernels (Tesla T4)
+# in the Kaggle Python image of November 2026 (Python 3.13 paths in the logs).
+# The exact package versions of that image were NOT recorded, and the DINOv2 weights
+# were loaded without a pinned Hub revision. The kernels need only what that image ships:
+#   torch (CUDA), transformers (AutoModel), numpy, pandas, opencv-python, pillow, requests
+# Use the current Kaggle GPU image, or pin compatible versions yourself, and record them.
+torch
+transformers
+numpy
+pandas
+opencv-python-headless
+pillow
+requests

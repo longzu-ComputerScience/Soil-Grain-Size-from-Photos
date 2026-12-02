@@ -1,0 +1,15 @@
+model,domain,metric,metric_type,value,n,source_note
+EXP-002,Kaggle train,LOSO mean EMD,exact,39.25787,24 soils,15 colour/texture photo statistics + Ridge(alpha=10)
+EXP-002,Kaggle train,LOSO p90 / max EMD,exact,69.074 / 94.625,24 soils,
+EXP-002,Kaggle train,paired camera proxy EMD (Motorola<->Samsung mean),exact,59.79,21 soils,
+EXP-026,Kaggle train,LOSO mean EMD,exact,41.63219,24 soils,uploaded arm multiscale_s2s4_attn_w1 (equal FRDR weight)
+EXP-026,Kaggle train,LOSO p90 / max EMD,exact,79.513 / 141.387,24 soils,
+EXP-026,FRDR -> Kaggle,leave-source-out EMD (no Kaggle soil in training),exact,57.68990,24 soils,
+EXP-027 B2,Kaggle train,LOSO mean EMD,exact,44.75309,24 soils,
+EXP-027 B2,Kaggle train,LOSO p90 / max EMD,exact,82.403 / 141.911,24 soils,
+EXP-027 B2,Kaggle train,paired camera proxy EMD (Motorola<->Samsung mean),exact,44.462,21 soils,measured later on the matched B2 control (EXP-032); not part of the original EXP-027 run
+EXP-027 B2,FRDR -> Kaggle,leave-source-out EMD (no Kaggle soil in training),exact,63.46492,24 soils,
+EXP-027 B2,FRDR (dry),5-fold soil CV interval-EMD lower bound,lower bound,16.54413,294 soils,
+EXP-027 B2,FRDR (dry; sand-like subset),5-fold soil CV interval-EMD lower bound,lower bound,7.26689,subset,
+EXP-027 B2,UCL-dev (iPhone 14 Pro),interval-EMD lower bound,lower bound,29.84563,33 soils,evaluation only; never trained on
+EXP-027 B2,UCL-dev (iPhone 14 Pro),MAE at measured 0.063 / 2 mm cutoffs (percentage points),exact at those cutoffs,2.33358 / 20.05920,33 soils,

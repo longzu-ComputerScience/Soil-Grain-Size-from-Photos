@@ -1,0 +1,7 @@
+uploaded_filename,model,submitted_utc,public_emd,private_emd,upload_sha256,notes
+submission_candidate_EXP027_B2_s10.csv,EXP-027 B2 (B2_s10),2026-11-10T11:43:48Z,44.40969,10.57924,f4d557f75426c5555e1eb6cf582f87103a5fdc08bca27af26c23a781d3715efa,best observed submission; rank 19 of 1071 on the private leaderboard
+submission_candidate_EXP026_multiscale_mil.csv,EXP-026 (multiscale_s2s4_attn_w1),2026-11-10T05:16:08Z,44.76693,20.17883,316726c9106079db46eb896b1705d4ef3c2ec70f1708d8c9ba66356dbb753d03,
+submission_final.csv,EXP-002 (pre-registered fallback),2026-11-10T05:04:53Z,53.60119,56.99782,8f516bdd992f34c162b441a6dea59e2794427ba99b146cd11a8d545500d4d1ab,uploaded file name is historical; same predictions as staged_exp002_first.csv
+staged_exp012_latent_median.csv,EXP-012,2026-11-01T15:05:09Z,81.75486,63.16628,a1b6d7f1a0d12599cb60af92836f1085aac36d8ca22b970b3cd02cfcd9756059,collapsed to 5 unique test curves
+staged_exp008_ensemble_50_50.csv,EXP-008,2026-11-01T14:19:32Z,68.86454,71.57937,cae6886b38fbd8d322ccda2918f048609f8989beac87111dfacaea0cce39f346,
+staged_exp002_first.csv,EXP-002,2026-11-01T09:10:48Z,53.60119,56.99782,39baf33dbea1b174a8590c2b88e15b255464208fb9f38a1708e0b40e5b939851,first submission

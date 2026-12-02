@@ -1,0 +1,21 @@
+[project]
+name = "soil-grain-size-from-photos"
+version = "1.0.0"
+description = "Multiscale DINOv2 tiles and gated-attention MIL for soil particle-size distributions from photos (Kaggle, 19th of 1,071 ranked entries)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "scikit-learn>=1.5",
+  "pillow>=10.0",
+  "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+data = ["kagglehub>=0.3", "kaggle>=1.6", "requests>=2.31"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

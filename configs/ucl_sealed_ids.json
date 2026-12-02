@@ -1,0 +1,17 @@
+{
+ "_comment": "UCL sample IDs sealed as an untouched hold-out during development; excluded from the B2 manifest. Identifiers only, no labels.",
+ "selected_sample_ids": [
+  11,
+  19,
+  51,
+  68,
+  70,
+  80,
+  81,
+  87,
+  96,
+  102,
+  110,
+  111
+ ]
+}

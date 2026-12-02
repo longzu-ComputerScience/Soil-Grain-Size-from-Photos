@@ -1,0 +1,4 @@
+# Optional: official data download and Kaggle kernel tooling.
+kagglehub
+kaggle
+requests

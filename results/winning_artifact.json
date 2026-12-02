@@ -1,0 +1,26 @@
+{
+  "competition": "Predicting Soil Grain Size Distributions from Images (soil-grain-size-from-photos)",
+  "model": "EXP-027 B2 (B2_s10)",
+  "uploaded_filename": "submission_candidate_EXP027_B2_s10.csv",
+  "upload_sha256": "f4d557f75426c5555e1eb6cf582f87103a5fdc08bca27af26c23a781d3715efa",
+  "upload_bytes": 1320,
+  "raw_predictions_sha256": "5f98b3e9d98df0d7434ea691e3a55db7b20eea553508fca97e61258a9607136d",
+  "loso_oof_sha256": "ae9017b63dd5d41501eed61b6e92d03c83c53493cac25047cd4946c31516f5d9",
+  "b2_manifest_meta_v2_sha256": "6849bd35ccc98715e570f6d130a5b5a38c413d5cfca6861b2492a52b23c281c8",
+  "frdr_cdf_bounds_sha256": "8dc7c557d934da30ae52d965defa0fe7b4f589b674ff694a6fbea5cd727e5250",
+  "scores": {"public_emd": 44.40969, "private_emd": 10.57924, "kaggle_loso_emd": 44.75309},
+  "leaderboard": {
+    "private_rank": 19,
+    "ranked_entries": 1071,
+    "top_percent": 1.77,
+    "note": "1,071 = rows returned by the paginated private leaderboard API; the competition metadata team count separately reports 1,070."
+  },
+  "private_improvement_vs_first_submission_percent": 81.44,
+  "selection_history": "B2 failed its pre-registered composite gate (54.109 vs 51.166 + 1.0 allowed) and was staged as an alternative candidate, then submitted. The leaderboard outcome does not change that development decision.",
+  "verification": {
+    "date": "2026-12-02",
+    "scores_and_rank": "Kaggle API (account-owned submission list and paginated private leaderboard), re-checked independently on 2026-12-02",
+    "upload_bytes": "SHA-256 of the account-owned uploaded CSV bodies matched the archived local files",
+    "reconstruction": "scripts/make_submission.py rebuilds the identical upload bytes from the archived raw predictions and the official template"
+  }
+}
