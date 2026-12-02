@@ -1,7 +1,9 @@
-# Soil Grain Size from Photos (**19th of 1,071 ranked entries · Top 1.77% · Private EMD 10.57924**)
+# Soil Grain Size from Photos (19th place solution of 1,071)
 
 **Multiscale DINOv2 and attention-based multiple-instance learning for soil particle-size distributions**
 
+> **19th of 1,071 ranked teams · Top 1.77% · Private EMD 10.57924**
+> 
 > Kaggle competition [*Predicting Soil Grain Size Distributions from Images*](https://www.kaggle.com/competitions/soil-grain-size-from-photos) (2026).
 > Our EXP-027 B2 model cut the observed Private-leaderboard error by 81.44% relative to our first submission.
 
